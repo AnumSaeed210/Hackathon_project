@@ -1,0 +1,68 @@
+/**
+ * Any CSS included here will be global. The classic template
+ * bundles Infima by default. Infima is a CSS framework designed to
+ * work well for content-centric websites.
+ */
+
+/* You can override the default Infima variables here. */
+:root {
+  --ifm-color-primary: #BADFDB;
+  --ifm-color-primary-dark: #a2d5d1;
+  --ifm-color-primary-darker: #95d0cb;
+  --ifm-color-primary-darkest: #79c6c0;
+  --ifm-color-primary-light: #d8e9e9;
+  --ifm-color-primary-lighter: #e0eeed;
+  --ifm-color-primary-lightest: #f4f9f9;
+  
+  --ifm-background-color: #FCF9EA;
+  --ifm-font-color-base: #1A1A1A;
+  --ifm-link-color: #BADFDB;
+  --ifm-link-hover-color: #FFBDBD;
+
+  --ifm-navbar-background-color: #FCF9EA;
+  --ifm-footer-background-color: #FCF9EA;
+
+  --ifm-button-background-color: #FFA4A4;
+  --ifm-button-background-color-hover: #FFBDBD;
+}
+
+/* For readability concerns, you should choose a lighter palette in dark mode. */
+[data-theme='dark'] {
+  --ifm-color-primary: #a2d5d1;
+  --ifm-color-primary-dark: #8ccfc9;
+  --ifm-color-primary-darker: #81cabe;
+  --ifm-color-primary-darkest: #64bfae;
+  --ifm-color-primary-light: #b8dbd9;
+  --ifm-color-primary-lighter: #c0dedd;
+  --ifm-color-primary-lightest: #dbebe9;
+
+  --ifm-background-color: #1A1A1A;
+  --ifm-font-color-base: #FCF9EA;
+  --ifm-link-color: #BADFDB;
+  --ifm-link-hover-color: #FFBDBD;
+
+  --ifm-navbar-background-color: #1A1A1A;
+  --ifm-footer-background-color: #1A1A1A;
+
+  --ifm-button-background-color: #FFA4A4;
+  --ifm-button-background-color-hover: #FFBDBD;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  color: #BADFDB;
+}
+
+.button.button--primary {
+  background-color: var(--ifm-button-background-color);
+  border-color: var(--ifm-button-background-color);
+  color: #1A1A1A;
+}
+
+.button.button--primary:hover {
+  background-color: var(--ifm-button-background-color-hover);
+  border-color: var(--ifm-button-background-color-hover);
+}
+
+.footer__title {
+  color: #BADFDB;
+}

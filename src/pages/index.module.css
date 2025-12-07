@@ -1,0 +1,84 @@
+.heroBanner {
+  padding: 4rem 0;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+  background-color: var(--ifm-background-color);
+}
+
+.heroContainer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap-reverse; /* Puts image on left on smaller screens */
+}
+
+.heroImageContainer {
+  flex: 1;
+  padding: 1rem;
+  max-width: 400px;
+}
+
+.heroImage {
+  width: 100%;
+  height: auto;
+}
+
+.heroTextContainer {
+  flex: 1;
+  padding: 1rem;
+  text-align: left;
+}
+
+.heroTitle {
+  font-size: 3rem;
+  font-weight: 700;
+  color: var(--ifm-color-primary);
+  margin-bottom: 1rem;
+}
+
+.heroSubhead {
+  font-size: 1.5rem;
+  color: var(--ifm-font-color-base);
+  margin-bottom: 2rem;
+}
+
+.buttons {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+.learningOutcomesSection {
+  padding: 4rem 0;
+}
+
+.learningOutcome {
+  margin-bottom: 2rem;
+  padding: 1.5rem;
+  border: 1px solid var(--ifm-color-primary);
+  border-radius: 8px;
+  background-color: var(--ifm-card-background-color);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+}
+
+.learningOutcome:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.learningOutcome h3 {
+  color: var(--ifm-color-primary);
+  margin-bottom: 1rem;
+}
+
+@media screen and (max-width: 996px) {
+  .heroTextContainer {
+    text-align: center;
+  }
+
+  .buttons {
+    justify-content: center;
+  }
+}
